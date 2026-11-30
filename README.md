@@ -1,5 +1,7 @@
 # EXP-6---Matrix-multiplication-using-cuBLAS-in-CUDA-C-
-
+NAME:IRIS A
+REF NO: 212225220040
+EXPT NO:6
 # Objective
 To implement matrix multiplication on the GPU using the cuBLAS library in CUDA C, and analyze the performance improvement over CPU-based matrix multiplication by leveraging GPU acceleration.
 
